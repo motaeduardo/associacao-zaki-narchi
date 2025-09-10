@@ -882,9 +882,6 @@ https://docs.google.com/document/d/1PruRAzAQiguNIWMv5oQMpMVIeoJaya2PMgnzfQvA1i0/
 
     <!-- Slick Carousel JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-
-    <!-- Script externo para ativar o carrossel -->
-    <script src="assets/JS/indexSWD.js"></script>
 </body>
 
 </html>
